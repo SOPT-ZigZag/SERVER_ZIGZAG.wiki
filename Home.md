@@ -1,1 +1,3 @@
-Welcome to the SERVER_ZIGZAG2 wiki!
+API 명세서
+=====
+
