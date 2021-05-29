@@ -1,12 +1,13 @@
-[METHOD] 이름
+[GET] 메인화면 배너 - /api/main/banner
 =====
 ### URL
 ```
+18.217.241.233:5000/api/main/banner
 ```
 
 ### PATH
 ```
-/api/banner
+/banner
 ```
 
 ### 요청 헤더
@@ -17,13 +18,14 @@ Content-Type: application/json
 ### 요청 바디
 | key | 설명 | 타입 | 비고 |
 |---|:---:|:---:|---:|
-| `key` | 설명 | `타입` | 비고란 |
 
 
 ### 응답 바디
 | key | 설명 | 타입 | 비고 |
 |---|:---:|:---:|---:|
-| `key` | 설명 | `타입` | 비고란 |
+| `_id` | 이미지 별 id 값 | `String` |  |
+| `img` | 배너 이미지 | `String` | S3 링크 |
+| `banner_idx` | 배너 이미지 인덱스 값 | `Number` | 랜덤 요청 위해서 추가했습니다. |
 
 
 
@@ -32,30 +34,20 @@ Content-Type: application/json
 {
     "status": 200,
     "success": true,
-    "message": "로그인 성공.",
+    "message": "배너 API 불러오기 성공",
     "data": {
-        "email": "홍길동@naver.com",
-        "password": "어쩌구",
-        "userName": "저쩌구"
+        "img": "https://soptzigzag.s3.us-east-2.amazonaws.com/banner.png",
+        "banner_idx": 1
     }
 }
 ```
 
 #### 실패
- - 원인은 여기에 작성
-```
-{
-    "status": 400,
-    "success": false,
-    "message": "필요한 값이 없습니다."
-}
-```
-
- - 원인은 여기에 작성
+ - 서버 내부 오류
 ```
 {
     "status": 500,
     "success": false,
-    "message": "로그인 실패."
+    "message": "서버 오류"
 }
 ```
