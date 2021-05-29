@@ -7,3 +7,4 @@ API 명세서
 
 ### 메인화면 
  - [배너 API](https://github.com/SOPT-ZigZag/SERVER_ZIGZAG/wiki/%5BGET%5D-%EB%A9%94%EC%9D%B8%ED%99%94%EB%A9%B4-%EB%B0%B0%EB%84%88)
+ - [상품 API](https://github.com/SOPT-ZigZag/SERVER_ZIGZAG/wiki/%5BGET%5D-%EB%A9%94%EC%9D%B8%ED%99%94%EB%A9%B4-%EC%83%81%ED%92%88)
