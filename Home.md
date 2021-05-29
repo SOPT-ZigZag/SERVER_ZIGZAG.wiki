@@ -11,5 +11,5 @@ API 명세서
 
 ### 스토어뷰 
 `담당자` : 김서현
- - [쇼핑몰 API]()
- - [스토리 API]()
+ - [쇼핑몰 API](https://github.com/SOPT-ZigZag/SERVER_ZIGZAG/wiki/%5BGET%5D-%EC%8A%A4%ED%86%A0%EC%96%B4%ED%99%94%EB%A9%B4-%EC%87%BC%ED%95%91%EB%AA%B0)
+ - [스토리 API](https://github.com/SOPT-ZigZag/SERVER_ZIGZAG/wiki/%5BGET%5D-%EC%8A%A4%ED%86%A0%EC%96%B4%ED%99%94%EB%A9%B4-%EC%8A%A4%ED%86%A0%EB%A6%AC)
