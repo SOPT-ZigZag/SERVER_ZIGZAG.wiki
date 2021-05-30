@@ -35,32 +35,24 @@ token: token
 #### 성공
 ```
 {
-    "status": 200,
-    "success": true,
-    "message": "로그인 성공.",
-    "data": {
-        "email": "홍길동@naver.com",
-        "password": "어쩌구",
-        "userName": "저쩌구"
+    "status" : 200,
+    "success" : true,
+    "message" : "성공",
+    "data" : {
+        img: story.img,
+        story_idx: story.story_idx,
+        brand: story.brand,
+        view: story.view,
     }
 }
 ```
 
 #### 실패
- - 원인은 여기에 작성
-```
-{
-    "status": 400,
-    "success": false,
-    "message": "필요한 값이 없습니다."
-}
-```
-
- - 원인은 여기에 작성
+- 서버 내부 오류
 ```
 {
     "status": 500,
     "success": false,
-    "message": "로그인 실패."
+    "message": "Server Error"
 }
 ```
