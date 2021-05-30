@@ -25,13 +25,13 @@ token: token
 ### 응답 바디
 | key | 설명 | 타입 | 비고 |
 |---|:---:|:---:|---:|
-| `_id` | 설명 | `string` | 비고란 |
-| `img` | 설명 | `string` | 비고란 |
-| `store_idx` | 설명 | `number` | 비고란 |
-| `brand` | 설명 | `string` | 비고란 |
-| `style` | 설명 | `string` | 비고란 |
-| `coupon` | 설명 | `number` | 비고란 |
-| `bookmark` | 설명 | `boolean` | 비고란 |
+| `_id` | 이미지 별 id 값 | `string` | |
+| `img` | 쇼핑몰 이미지 | `string` | S3 링크 |
+| `store_idx` | 쇼핑몰 이미지 인덱스 값 | `number` | 랜덤 요청을 위함 |
+| `brand` | 쇼핑몰명 | `string` | |
+| `style` | 쇼핑몰 스타일 | `string` | |
+| `coupon` | 쿠폰값 | `number` |  |
+| `bookmark` | 즐겨찾기 | `boolean` | |
 
 
 
