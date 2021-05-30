@@ -61,12 +61,3 @@ token: token
     "message": "Server Error"
 }
 ```
-
- - 원인은 여기에 작성
-```
-{
-    "status": 500,
-    "success": false,
-    "message": "로그인 실패."
-}
-```
