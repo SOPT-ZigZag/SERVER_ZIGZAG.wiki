@@ -38,16 +38,16 @@ token: token
 #### 성공
 ```
 {
-    "status" : 200,
-    "success" : true,
-    "message" : "성공",
-    "data" : {
-        img: store.img,
-        store_idx: store.store_idx,
-        brand: store.brand,
-        style: store.style,
-        coupon: store.coupon,
-        bookmark: store.bookmark,
+    "status": 200,
+    "success": true,
+    "message": "성공",
+    "data": {
+        "img": "https://soptzigzag.s3.us-east-2.amazonaws.com/store_2.png",
+        "store_idx": 1,
+        "brand": "양상추",
+        "style": "심플베이직, 러블리",
+        "coupon": 2000,
+        "bookmark": "false"
     }
 }
 ```
