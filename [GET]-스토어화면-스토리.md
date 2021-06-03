@@ -35,14 +35,14 @@ token: token
 #### 성공
 ```
 {
-    "status" : 200,
-    "success" : true,
-    "message" : "성공",
-    "data" : {
-        img: story.img,
-        story_idx: story.story_idx,
-        brand: story.brand,
-        view: story.view,
+    "status": 200,
+    "success": true,
+    "message": "성공",
+    "data": {
+        "img": "https://soptzigzag.s3.us-east-2.amazonaws.com/story_1.png",
+        "story_idx": 0,
+        "brand": "고슴도치",
+        "view": 84761
     }
 }
 ```
