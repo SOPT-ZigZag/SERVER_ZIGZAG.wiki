@@ -19,7 +19,6 @@ token: token
 ### 요청 바디
 | key | 설명 | 타입 | 비고 |
 |---|:---:|:---:|---:|
-| `key` | 설명 | `타입` | 비고란 |
 
 
 ### 응답 바디
@@ -32,6 +31,8 @@ token: token
 | `style` | 쇼핑몰 스타일 | `string` | |
 | `coupon` | 쿠폰값 | `number` |  |
 | `bookmark` | 즐겨찾기 | `boolean` | |
+| `z_only` | ZIGZAG 단독 쇼핑몰 여부 | `boolean` | |
+| `follower` | 팔로워 수 | `number` |  |
 
 
 
@@ -42,12 +43,14 @@ token: token
     "success": true,
     "message": "성공",
     "data": {
-        "img": "https://soptzigzag.s3.us-east-2.amazonaws.com/store_2.png",
-        "store_idx": 1,
-        "brand": "양상추",
+        "img": "https://soptzigzag.s3.us-east-2.amazonaws.com/store_1.png",
+        "store_idx": 0,
+        "brand": "동물원",
         "style": "심플베이직, 러블리",
-        "coupon": 2000,
-        "bookmark": "false"
+        "coupon": 1000,
+        "bookmark": "false",
+        "z_only": true,
+        "follower": 56310
     }
 }
 ```
