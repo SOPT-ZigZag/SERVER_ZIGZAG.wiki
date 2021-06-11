@@ -1,4 +1,4 @@
-[GET] 스토어화면 스토리 - /api/store
+[GET] 스토어화면 스토리 - /api/story
 =====
 ### URL
 ```
