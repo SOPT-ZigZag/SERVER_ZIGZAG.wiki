@@ -35,7 +35,7 @@ Content-Type: application/json
 | `delivery_today` | 오늘출발 여부 | `Boolean` | true: 오늘출발, false: 오늘출발 X |
 
 #### 성공 <할인 가능한(discount_idx : 1)인 데이터만 불러옵니다.>
-```
+```typescript
 {
     "status": 200,
     "success": true,
@@ -77,7 +77,7 @@ Content-Type: application/json
 
 #### 실패
  - 서버 내부 오류
-```
+```typescript
 {
     "status": 500,
     "success": false,
