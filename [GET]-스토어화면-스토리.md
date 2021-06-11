@@ -37,12 +37,17 @@ token: token
 {
     "status": 200,
     "success": true,
-    "message": "성공",
+    "message": "스토어 API 불러오기 성공",
     "data": {
-        "img": "https://soptzigzag.s3.us-east-2.amazonaws.com/story_1.png",
-        "story_idx": 0,
-        "brand": "고슴도치",
-        "view": 84761
+        "story": [
+            {
+                "_id": "60b1d70e8f3e585068eb83dc",
+                "img": "https://soptzigzag.s3.us-east-2.amazonaws.com/story_2.png",
+                "story_idx": 1,
+                "brand": "귓속말",
+                "view": 94711
+            }
+        ]
     }
 }
 ```
