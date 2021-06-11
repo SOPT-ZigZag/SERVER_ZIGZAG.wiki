@@ -41,16 +41,21 @@ token: token
 {
     "status": 200,
     "success": true,
-    "message": "성공",
+    "message": "쇼핑몰 API 불러오기 성공",
     "data": {
-        "img": "https://soptzigzag.s3.us-east-2.amazonaws.com/store_1.png",
-        "store_idx": 0,
-        "brand": "동물원",
-        "style": "심플베이직, 러블리",
-        "coupon": 1000,
-        "bookmark": "false",
-        "z_only": true,
-        "follower": 56310
+        "store": [
+            {
+                "_id": "60b1f18c28cf3c2102bbc2b3",
+                "img": "https://soptzigzag.s3.us-east-2.amazonaws.com/store_2.png",
+                "store_idx": 1,
+                "brand": "양상추",
+                "style": "심플베이직, 러블리",
+                "coupon": 2000,
+                "bookmark": "false",
+                "z_only": false,
+                "follower": 42108
+            }
+        ]
     }
 }
 ```
