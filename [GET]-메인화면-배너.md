@@ -30,21 +30,36 @@ Content-Type: application/json
 
 
 #### 성공
-```
+```typescript
 {
     "status": 200,
     "success": true,
     "message": "배너 API 불러오기 성공",
     "data": {
-        "img": "https://soptzigzag.s3.us-east-2.amazonaws.com/banner.png",
-        "banner_idx": 1
+        "banner": [
+            {
+                "_id": "60b1b2746f3b971cea8f33f9",
+                "img": "https://soptzigzag.s3.us-east-2.amazonaws.com/banner.png",
+                "banner_idx": 0
+            },
+            {
+                "_id": "60b1b2a76f3b971cea8f33fa",
+                "img": "https://soptzigzag.s3.us-east-2.amazonaws.com/banner.png",
+                "banner_idx": 1
+            },
+            {
+                "_id": "60b1b2b26f3b971cea8f33fb",
+                "img": "https://soptzigzag.s3.us-east-2.amazonaws.com/banner.png",
+                "banner_idx": 2
+            }
+        ]
     }
 }
 ```
 
 #### 실패
  - 서버 내부 오류
-```
+```typescript
 {
     "status": 500,
     "success": false,
