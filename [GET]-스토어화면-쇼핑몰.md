@@ -37,7 +37,7 @@ token: token
 
 
 #### 성공
-```
+```typescript
 {
     "status": 200,
     "success": true,
@@ -57,7 +57,7 @@ token: token
 
 #### 실패
  - 서버 내부 오류
-```
+```typescript
 {
     "status": 500,
     "success": false,
